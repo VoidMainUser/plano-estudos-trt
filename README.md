@@ -8,6 +8,7 @@ Material de estudo para os cargos de **Analista Judiciário (código 14)** e **T
 
 - `plano-de-estudos.md` — roteiro completo: o jogo, método, prioridades, 24 módulos, calendário dia a dia (15/12/2026 → 22/01/2027), redação, simulados, contingências e logística.
 - `pontos-chave.md` — revisão de alto rendimento por módulo, com pegadinhas, versões para memorizar e erros clássicos.
+- `guia-estudo-com-ia.md` — protocolo para usar o Hermes Agent como tutor durante o plano: briefing do módulo, plantão de questões, diagnóstico de erros por lote, recuperação ativa e caderno de erros.
 - `analista-judiciario-ti.md` / `tecnico-judiciario-ti.md` — mapeamento fiel do Anexo II (Conteúdos Programáticos) de cada cargo.
 - `edital_TRT4_2026_FCC.pdf` — Edital nº 01/2026 (DOU de 22/10/2026).
 - `site/` — site estático do plano e dos pontos-chave (HTML/CSS/JS, sem build step).
